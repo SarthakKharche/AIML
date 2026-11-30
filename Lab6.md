@@ -1,3 +1,5 @@
+##To simulate a rational agent that selects actions according to percepts and a utility measure
+
 actions = ["CLEAN", "MOVE", "WAIT"]
 percepts = [{"dirt":0.9}, {"dirt":0.2}, {"dirt":0.0}]
 
