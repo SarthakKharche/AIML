@@ -21,3 +21,4 @@ for percept in percepts:
   print("Utilities:", scores)
   print("Selected Action:", action)
   print()
+  
